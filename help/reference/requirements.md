@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 09ee359440c122702a6ce83708c98af3862c9cc9
 workflow-type: tm+mt
-source-wordcount: 727
+source-wordcount: '727'
 ht-degree: 39%
-
 ---
-
 # Requisitos para o serviço de ID de visitante da Adobe {#requirements-for-the-experience-cloud-id-service}
 
 Consulte esta seção para verificar se você está usando as soluções, os serviços e as versões de código adequadas exigidas pelo Serviço de ID do visitante.
@@ -50,9 +48,9 @@ Consulte [tags](https://experienceleague.adobe.com/docs/experience-platform/tags
 
 Para implementações não padrão ou manuais, você deve configurar o Serviço de ID de visitante conforme descrito pelos procedimentos deste guia. Assim como nas diretrizes de implementação padrão acima, a inserção e o carregamento inadequados do código criarão uma implementação não compatível.
 
-## Requisitos corporativos da CX: ID da organização IMS {#section-a02f537129a64ffbb690d5738d360c26}
+## Requisitos do CX Enterprise: ID da organização IMS {#section-a02f537129a64ffbb690d5738d360c26}
 
-Para usar o Serviço de ID de visitante, sua empresa deve estar habilitada para o CX Enterprise e ter uma ID da organização IMS. Verifique a lista a seguir caso não saiba ao certo o status da CX Enterprise da sua empresa e precise localizar a ID da organização IMS.
+Para usar o Serviço de ID de visitante, a empresa deve estar habilitada para o CX Enterprise e ter uma ID da organização IMS. Verifique a lista a seguir caso não saiba ao certo o status da CX Enterprise da sua empresa e precise localizar a ID da organização IMS.
 
 >[!IMPORTANT]
 >
@@ -61,7 +59,7 @@ Para usar o Serviço de ID de visitante, sua empresa deve estar habilitada para 
 <table id="table_6C74B676EB094C568D2439FDCC9A7830"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> Status corporativo da CX </th> 
+   <th colname="col1" class="entry"> Status do CX Enterprise </th> 
    <th colname="col2" class="entry"> Descrição </th> 
   </tr> 
  </thead>
@@ -72,11 +70,11 @@ Para usar o Serviço de ID de visitante, sua empresa deve estar habilitada para 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>Não tenho certeza</b> </p> </td> 
-   <td colname="col2"> <p> Se não souber ao certo o status da empresa no CX, pergunte para quem gerencia a conta da Adobe se os membros da empresa podem fazer logon em <a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a> usando uma Adobe ID. Se sim, você está habilitado e um administrador poderá exibir sua ID da organização IMS. Para encontrar a ID da organização IMS, consulte a seção "Página de Administração" na <a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=pt-BR" format="https" scope="external"> CX Enterprise Administration</a>. </p> </td> 
+   <td colname="col2"> <p> Se não souber ao certo o status da CX Enterprise da empresa, pergunte para quem gerencia a conta da Adobe se os membros da empresa podem fazer logon em <a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a> usando uma Adobe ID. Se sim, você está habilitado e um administrador poderá exibir sua ID da organização IMS. Para encontrar a ID da organização IMS, consulte a seção "Página de Administração" em <a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=pt-BR" format="https" scope="external"> Administração do CX Enterprise</a>. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>Não habilitada</b> </p> </td> 
-   <td colname="col2"> <p> Se a empresa não estiver habilitada para o CX Enterprise, consulte <a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=pt-BR" format="https" scope="external"> Principais serviços - Habilitando suas soluções</a> para começar. </p> </td> 
+   <td colname="col2"> <p> Se a empresa não estiver habilitada para a CX Enterprise, consulte <a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=pt-BR" format="https" scope="external"> Serviços principais - Habilitando suas soluções</a> para começar. </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -98,7 +96,7 @@ As seções a seguir listam as versões mínimas do código necessárias para us
 <table id="table_8E773F76DBCB4797A0C117080CA8707C"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> Solução corporativa CX </th> 
+   <th colname="col1" class="entry"> Solução da CX Enterprise </th> 
    <th colname="col3" class="entry"> Biblioteca de código </th> 
    <th colname="col4" class="entry"> Requisitos da versão </th> 
   </tr> 
@@ -129,11 +127,11 @@ As seções a seguir listam as versões mínimas do código necessárias para us
   </tr> 
   <tr> 
    <td colname="col1" morerows="1"> <p> <b> <span class="keyword"> Target </span> </b> </p> </td> 
-   <td colname="col3"> <p> <span class="codeph"> mbox.js</span> </p> <p>Consulte <a href="https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/client-side/at-js-implementation/at-js/overview" format="https" scope="external">código mbox</a>. </p> </td> 
+   <td colname="col3"> <p> <span class="codeph"> mbox.js</span> </p> <p>Consulte <a href="https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/at-js/overview" format="https" scope="external">código mbox</a>. </p> </td> 
    <td colname="col4"> <p>61 </p> </td> 
   </tr> 
   <tr> 
-   <td colname="col3"> <p> <span class="codeph"> at.js</span> </p> <p>Consulte <a href="https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works" format="https" scope="external">Implementação de at.js</a>. </p> </td> 
+   <td colname="col3"> <p> <span class="codeph"> at.js</span> </p> <p>Consulte <a href="https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works" format="https" scope="external">Implementação de at.js</a>. </p> </td> 
    <td colname="col4"> <p>0.9.1 </p> </td> 
   </tr> 
  </tbody> 
